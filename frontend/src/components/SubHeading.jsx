@@ -1,5 +1,7 @@
-export const SubHeading = ({label}) => {
-  return <div className="text-slate-500 text-md pt-1 px-4 pb-4">
-    {label}
-  </div>
+export const SubHeading = ({ label }) => {
+  return (
+    <p className="pt-2 pb-6 text-sm text-ink-900/55">
+      {label}
+    </p>
+  )
 }

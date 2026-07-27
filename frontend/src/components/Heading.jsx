@@ -1,5 +1,7 @@
-export const Heading = ({label}) => {
-  return <div className="font-bold text-4xl pt-6">
-    {label}
-  </div>
+export const Heading = ({ label }) => {
+  return (
+    <h1 className="pt-2 font-serif text-3xl font-medium tracking-tight text-ink-900">
+      {label}
+    </h1>
+  )
 }

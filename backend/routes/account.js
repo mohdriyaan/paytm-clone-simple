@@ -22,44 +22,6 @@ router.get("/balance",authMiddleware,async(req,res)=>{
 })
 
 router.post("/transfer",authMiddleware,async(req,res)=>{
-  // Bad Solution
-  // const {to, amount} = req.body
-
-  // const account = await Account.findOne({
-  //   userId : req.userId 
-  // })
-  
-  // if(account.balance < amount){
-  //   return res.status(400).json({
-  //     message : "Insufficient Balance"
-  //   })
-  // }
-
-  // const anotherUserExists = await Account.findOne({
-  //   userId : to 
-  // })
-  
-  // if(!anotherUserExists){
-  //   return res.status(400).json({
-  //     message : "Transfer failed. Invalid account."
-  //   })
-  // }
-
-  // await Account.updateOne(
-  //   {userId : req.userId},
-  //   {$inc : {balance : -amount}}
-  // )
-
-  // await Account.updateOne(
-  //   {userId : to},
-  //   {$inc : {balance : amount}}
-  // )
-
-  // return res.status(200).json({
-  //   message : "Account transfer successfully"
-  // })
-
-  // Better solution
   const session = await mongoose.startSession()
 
   try{
